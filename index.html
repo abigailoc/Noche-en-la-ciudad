@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Una noche conmigo: portafolio fotográfico.">
+  <title>Proyecto final | Una noche conmigo</title>
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#inicio">PROYECTO FINAL</a>
+    <nav aria-label="Navegación principal">
+      <a href="#inicio" class="nav-link active">Inicio</a>
+      <a href="#proyecto" class="nav-link">Proyecto</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="inicio" class="intro-section">
+      <div class="intro-copy">
+        <p class="eyebrow">PORTAFOLIO FOTOGRÁFICO · 2026</p>
+        <h1>Una noche <em>conmigo</em></h1>
+        <p class="intro-lead">Estar sola no siempre significa sentirse sola.</p>
+        <p class="intro-text">A veces, salir a caminar, observar la ciudad y disfrutar de nuestros propios pensamientos puede convertirse en uno de los mejores momentos de la noche.</p>
+        <a class="text-link" href="#proyecto">Explorar el proyecto <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="intro-image image-placeholder" role="img" aria-label="Espacio reservado para la fotografía de portada">
+        <span>Fotografía de portada</span>
+        <small>Agrega aquí tu imagen: fotos/portada.jpg</small>
+      </div>
+    </section>
+
+    <section class="about-strip">
+      <span class="eyebrow">EL CONCEPTO</span>
+      <p>Un recorrido nocturno contado en diez imágenes: pequeños detalles, luces cálidas y momentos de tranquilidad en medio del movimiento de la ciudad.</p>
+    </section>
+
+    <section id="proyecto" class="gallery-section">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">LA HISTORIA EN DIEZ MOMENTOS</p>
+          <h2>El recorrido</h2>
+        </div>
+        <p class="section-note">Selecciona una fotografía para descubrir su título.</p>
+      </div>
+
+      <div class="gallery-grid" id="gallery">
+        <!-- Las imágenes se cargan desde la carpeta fotos. Reemplaza los archivos manteniendo sus nombres. -->
+        <button class="photo-card card-1" data-index="0" aria-label="Abrir fotografía 1: La ciudad también tiene sus momentos">
+          <img src="fotos/foto-01.jpg" alt="La ciudad también tiene sus momentos" onerror="this.style.display='none'; this.parentElement.classList.add('is-placeholder')">
+          <span class="placeholder-label">FOTO 01</span><span class="photo-hover">La ciudad también tiene sus momentos</span>
+        </button>
+        <button class="photo-card card-2" data-index="1" aria-label="Abrir fotografía 2: Esta noche es para mí">
+          <img src="fotos/foto-02.jpg" alt="Esta noche es para mí" onerror="this.style.display='none'; this.parentElement.classList.add('is-placeholder')">
+          <span class="placeholder-label">FOTO 02</span><span class="photo-hover">Esta noche es para mí</span>
+        </button>
+        <button class="photo-card card-3" data-index="2" aria-label="Abrir fotografía 3: Sin prisa">
+          <img src="fotos/foto-03.jpg" alt="Sin prisa" onerror="this.style.display='none'; this.parentElement.classList.add('is-placeholder')">
+          <span class="placeholder-label">FOTO 03</span><span class="photo-hover">Sin prisa</span>
+        </button>
+        <button class="photo-card card-4" data-index="3" aria-label="Abrir fotografía 4: Detenerme a observar">
+          <img src="fotos/foto-04.jpg" alt="Detenerme a observar" onerror="this.style.display='none'; this.parentElement.classList.add('is-placeholder')">
+          <span class="placeholder-label">FOTO 04</span><span class="photo-hover">Detenerme a observar</span>
+        </button>
+        <button class="photo-card card-5" data-index="4" aria-label="Abrir fotografía 5: Mi pequeño universo">
+          <img src="fotos/foto-05.jpg" alt="Mi pequeño universo" onerror="this.style.display='none'; this.parentElement.classList.add('is-placeholder')">
+          <span class="placeholder-label">FOTO 05</span><span class="photo-hover">Mi pequeño universo</span>
+        </button>
+        <button class="photo-card card-6" data-index="5" aria-label="Abrir fotografía 6: Mi propia compañía">
+          <img src="fotos/foto-06.jpg" alt="Mi propia compañía" onerror="this.style.display='none'; this.parentElement.classList.add('is-placeholder')">
+          <span class="placeholder-label">FOTO 06</span><span class="photo-hover">Mi propia compañía</span>
+        </button>
+        <button class="photo-card card-7" data-index="6" aria-label="Abrir fotografía 7: También disfruto estar conmigo">
+          <img src="fotos/foto-07.jpg" alt="También disfruto estar conmigo" onerror="this.style.display='none'; this.parentElement.classList.add('is-placeholder')">
+          <span class="placeholder-label">FOTO 07</span><span class="photo-hover">También disfruto estar conmigo</span>
+        </button>
+        <button class="photo-card card-8" data-index="7" aria-label="Abrir fotografía 8: Encontrar mi propia luz">
+          <img src="fotos/foto-08.jpg" alt="Encontrar mi propia luz" onerror="this.style.display='none'; this.parentElement.classList.add('is-placeholder')">
+          <span class="placeholder-label">FOTO 08</span><span class="photo-hover">Encontrar mi propia luz</span>
+        </button>
+        <button class="photo-card card-9" data-index="8" aria-label="Abrir fotografía 9: La tranquilidad de no tener prisa">
+          <img src="fotos/foto-09.jpg" alt="La tranquilidad de no tener prisa" onerror="this.style.display='none'; this.parentElement.classList.add('is-placeholder')">
+          <span class="placeholder-label">FOTO 09</span><span class="photo-hover">La tranquilidad de no tener prisa</span>
+        </button>
+        <button class="photo-card card-10" data-index="9" aria-label="Abrir fotografía 10: Siempre puedo volver a mí">
+          <img src="fotos/foto-10.jpg" alt="Siempre puedo volver a mí" onerror="this.style.display='none'; this.parentElement.classList.add('is-placeholder')">
+          <span class="placeholder-label">FOTO 10</span><span class="photo-hover">Siempre puedo volver a mí</span>
+        </button>
+      </div>
+    </section>
+
+    <footer>
+      <span>UNA NOCHE CONMIGO</span>
+      <span>PROYECTO FINAL · FOTOGRAFÍA</span>
+    </footer>
+  </main>
+
+  <div class="title-overlay" id="titleOverlay" aria-hidden="true">
+    <button class="overlay-close" id="closeOverlay" aria-label="Cerrar">×</button>
+    <p class="eyebrow">FOTOGRAFÍA <span id="overlayNumber">01</span> / 10</p>
+    <button class="overlay-title" id="openPhoto">La ciudad también tiene sus momentos <span>↗</span></button>
+    <p class="overlay-hint">Selecciona el título para abrir la fotografía completa</p>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
