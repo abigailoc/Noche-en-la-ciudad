@@ -585,3 +585,28 @@ footer {
     transition: none !important;
   }
 }
+/* CIERRE DE LA GALERÍA */
+
+.gallery-grid .card-9,
+.gallery-grid .card-10 {
+  grid-row: auto;
+  grid-column: span 6;
+  height: auto;
+  aspect-ratio: auto;
+  background: transparent;
+}
+
+.gallery-grid .card-9 img,
+.gallery-grid .card-10 img {
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+  display: block;
+}
+
+@media (max-width: 760px) {
+  .gallery-grid .card-9,
+  .gallery-grid .card-10 {
+    grid-column: 1 / -1;
+  }
+}
