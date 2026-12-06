@@ -3,26 +3,83 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Fotografía | Una noche conmigo</title>
+  <meta name="description" content="Sin rumbo, una historia entre el ruido y el silencio.">
+  <title>Fotografía | Sin rumbo</title>
   <link rel="stylesheet" href="estilos.css">
 </head>
+
 <body class="photo-page">
+
   <header class="topbar">
-    <a class="brand" href="index.html">PROYECTO FINAL</a>
-    <a class="nav-link" href="index.html#proyecto">← Volver al proyecto</a>
+    <a class="brand" href="index.html">SIN RUMBO</a>
+
+    <a class="nav-link" href="index.html#proyecto">
+      ← Volver al proyecto
+    </a>
   </header>
+
   <main class="single-photo-wrap">
-    <p class="eyebrow" id="photoNumber">FOTOGRAFÍA 01 / 10</p>
-    <h1 id="photoTitle">La ciudad también tiene sus momentos</h1>
+
+    <p class="eyebrow">
+      ENTRE EL RUIDO Y EL SILENCIO
+    </p>
+
+    <p class="eyebrow" id="photoNumber">
+      FOTOGRAFÍA 01 / 10
+    </p>
+
+    <h1 id="photoTitle">Antes de rodar</h1>
+
     <div class="single-photo-frame">
-      <img id="fullPhoto" src="fotos/foto-01.jpg" alt="Fotografía seleccionada">
-      <p id="missingPhoto" class="missing-photo">Aquí aparecerá tu fotografía en su tamaño completo.<br>Agrega el archivo correspondiente a la carpeta <strong>fotos</strong>.</p>
+
+      <img
+        id="fullPhoto"
+        alt="Fotografía seleccionada"
+      >
+
+      <p id="missingPhoto" class="missing-photo" style="display:none;">
+        No se pudo cargar la fotografía.
+        Intenta actualizar la página.
+      </p>
+
     </div>
+
     <div class="photo-navigation">
-      <a id="previousPhoto" href="#">← Anterior</a>
-      <a id="nextPhoto" href="#">Siguiente →</a>
+
+      <a id="previousPhoto" href="index.html#proyecto">
+        ← Anterior
+      </a>
+
+      <a href="index.html#proyecto">
+        Galería
+      </a>
+
+      <a id="nextPhoto" href="index.html#proyecto">
+        Siguiente →
+      </a>
+
     </div>
+
   </main>
+
+  <footer>
+
+    <span class="footer-left">
+      SIN RUMBO © 2026
+    </span>
+
+    <div class="footer-center">
+      <strong>Melisa Abigail Cervantes Ortega</strong>
+      <span>Portafolio fotográfico</span>
+    </div>
+
+    <span class="footer-right">
+      PROYECTO FINAL · FOTOGRAFÍA
+    </span>
+
+  </footer>
+
   <script src="app.js"></script>
+
 </body>
 </html>
