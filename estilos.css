@@ -587,13 +587,38 @@ footer {
 }
 /* CIERRE DE LA GALERÍA */
 
+@media (min-width: 761px) {
+
+  .gallery-grid {
+    grid-template-rows: repeat(8, clamp(65px, 9vw, 140px)) auto;
+  }
+
+  .gallery-grid .card-7 {
+    grid-area: 7 / 1 / 9 / 8;
+  }
+
+  .gallery-grid .card-8 {
+    grid-area: 7 / 8 / 9 / 13;
+  }
+
+  .gallery-grid .card-9 {
+    grid-area: 9 / 3 / 10 / 7;
+    margin-right: 12px;
+  }
+
+  .gallery-grid .card-10 {
+    grid-area: 9 / 7 / 10 / 11;
+    margin-left: 12px;
+  }
+}
+
 .gallery-grid .card-9,
 .gallery-grid .card-10 {
-  grid-row: auto;
-  grid-column: span 6;
+  margin-top: 28px;
   height: auto;
   aspect-ratio: auto;
   background: transparent;
+  align-self: start;
 }
 
 .gallery-grid .card-9 img,
@@ -602,11 +627,19 @@ footer {
   height: auto;
   object-fit: contain;
   display: block;
+  transform: none;
 }
 
 @media (max-width: 760px) {
+
+  .gallery-grid {
+    grid-auto-rows: auto;
+  }
+
   .gallery-grid .card-9,
   .gallery-grid .card-10 {
     grid-column: 1 / -1;
+    width: 85%;
+    margin: 20px auto;
   }
 }
